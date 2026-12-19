@@ -3,28 +3,28 @@
 class CommunityCloud < Formula
   desc "Build and run a Kubernetes cloud of your own, on your own machines"
   homepage "https://github.com/Mellow-Technology/community-cloud"
-  version "0.18.0"
+  version "0.18.1"
   license "LGPL-3.0-or-later"
 
   on_macos do
     on_arm do
-      url "https://github.com/Mellow-Technology/community-cloud/releases/download/installer-v0.18.0/community-cloud-macos-arm64"
-      sha256 "7b9a8f4b992b89ca879af42a11604eab834d48d22eb7ee0fe1615960098e52df"
+      url "https://github.com/Mellow-Technology/community-cloud/releases/download/installer-v0.18.1/community-cloud-macos-arm64"
+      sha256 "2a37c076e868f86d8a9a66893be4d475fecc8a6d99eeb5694077482e84a9e118"
     end
     on_intel do
-      url "https://github.com/Mellow-Technology/community-cloud/releases/download/installer-v0.18.0/community-cloud-macos-x64"
-      sha256 "0a53b84402f3b10caf26ffeae5b381dc707cbd1d61f7ae4a7c1001cca23bf7db"
+      url "https://github.com/Mellow-Technology/community-cloud/releases/download/installer-v0.18.1/community-cloud-macos-x64"
+      sha256 "6e7422fe4e161dd55cf97048e84d22bc2c967cd04552d0c7dc71af4b7e158f2a"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/Mellow-Technology/community-cloud/releases/download/installer-v0.18.0/community-cloud-linux-arm64"
-      sha256 "81eba29d63fa29b591ce25f133093e78864cbc4e37608d6de3f67d36593568cb"
+      url "https://github.com/Mellow-Technology/community-cloud/releases/download/installer-v0.18.1/community-cloud-linux-arm64"
+      sha256 "b5061bb54dcbe00f3f34d832344bc3f0794460132432eb3d8c8b63eb02490cb3"
     end
     on_intel do
-      url "https://github.com/Mellow-Technology/community-cloud/releases/download/installer-v0.18.0/community-cloud-linux-x64"
-      sha256 "5e7333a8e5bc5e5b1dba0f448ea665f06d9dfcaa85c670b1bd351d28b3f67363"
+      url "https://github.com/Mellow-Technology/community-cloud/releases/download/installer-v0.18.1/community-cloud-linux-x64"
+      sha256 "4597d6ba3894f66af6d2674452b539d931e8b60b3c6b7f099212ff173ff3104c"
     end
   end
 
