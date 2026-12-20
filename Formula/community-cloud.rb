@@ -3,28 +3,28 @@
 class CommunityCloud < Formula
   desc "Build and run a Kubernetes cloud of your own, on your own machines"
   homepage "https://github.com/Mellow-Technology/community-cloud"
-  version "0.18.1"
+  version "0.19.0"
   license "LGPL-3.0-or-later"
 
   on_macos do
     on_arm do
-      url "https://github.com/Mellow-Technology/community-cloud/releases/download/installer-v0.18.1/community-cloud-macos-arm64"
-      sha256 "2a37c076e868f86d8a9a66893be4d475fecc8a6d99eeb5694077482e84a9e118"
+      url "https://github.com/Mellow-Technology/community-cloud/releases/download/installer-v0.19.0/community-cloud-macos-arm64.tar.gz"
+      sha256 "0a10cdb347b79b38274900043f33b27b541609dc0b51958f2085fd867c3bb89c"
     end
     on_intel do
-      url "https://github.com/Mellow-Technology/community-cloud/releases/download/installer-v0.18.1/community-cloud-macos-x64"
-      sha256 "6e7422fe4e161dd55cf97048e84d22bc2c967cd04552d0c7dc71af4b7e158f2a"
+      url "https://github.com/Mellow-Technology/community-cloud/releases/download/installer-v0.19.0/community-cloud-macos-x64.tar.gz"
+      sha256 "fdd0ee6657bb2bd365fabfcef1e5ae38b1ecb4b9f0941862ee1bef8a8099f7ac"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/Mellow-Technology/community-cloud/releases/download/installer-v0.18.1/community-cloud-linux-arm64"
-      sha256 "b5061bb54dcbe00f3f34d832344bc3f0794460132432eb3d8c8b63eb02490cb3"
+      url "https://github.com/Mellow-Technology/community-cloud/releases/download/installer-v0.19.0/community-cloud-linux-arm64.tar.gz"
+      sha256 "866beefac07c1c04be9e74808fc0313b92fd48b9db754e4e14b9424fa93d113a"
     end
     on_intel do
-      url "https://github.com/Mellow-Technology/community-cloud/releases/download/installer-v0.18.1/community-cloud-linux-x64"
-      sha256 "4597d6ba3894f66af6d2674452b539d931e8b60b3c6b7f099212ff173ff3104c"
+      url "https://github.com/Mellow-Technology/community-cloud/releases/download/installer-v0.19.0/community-cloud-linux-x64.tar.gz"
+      sha256 "694d770ac2147138fd9abbb4825127b23b8c03cad12dbf4a1e85b083a2c42b51"
     end
   end
 
