@@ -3,28 +3,28 @@
 class CommunityCloud < Formula
   desc "Build and run a Kubernetes cloud of your own, on your own machines"
   homepage "https://github.com/Mellow-Technology/community-cloud"
-  version "0.25.2"
+  version "0.26.0"
   license "LGPL-3.0-or-later"
 
   on_macos do
     on_arm do
-      url "https://github.com/Mellow-Technology/community-cloud/releases/download/installer-v0.25.2/community-cloud-macos-arm64.tar.gz"
-      sha256 "202cb3a697ad356054dc917a76759f6aac8ddadb602543ad2a40fe4a642f1b22"
+      url "https://github.com/Mellow-Technology/community-cloud/releases/download/installer-v0.26.0/community-cloud-macos-arm64.tar.gz"
+      sha256 "5d423f2162a66fb460c94ad6b411b71a29448d4aa375fce0ee031961557d9f88"
     end
     on_intel do
-      url "https://github.com/Mellow-Technology/community-cloud/releases/download/installer-v0.25.2/community-cloud-macos-x64.tar.gz"
-      sha256 "ade3aa96cd1f2f8d9b0a3f826a9934404653a4aafbc940f9148ba6158ceeff46"
+      url "https://github.com/Mellow-Technology/community-cloud/releases/download/installer-v0.26.0/community-cloud-macos-x64.tar.gz"
+      sha256 "51cfbddb1f0bb183ab558335e30966f755d5e9d83623d03f043b17896bd8559c"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/Mellow-Technology/community-cloud/releases/download/installer-v0.25.2/community-cloud-linux-arm64.tar.gz"
-      sha256 "129805de0af96ba1a074c1e01801635a58ca72b29112ff4df3ebb9c853dd3dd5"
+      url "https://github.com/Mellow-Technology/community-cloud/releases/download/installer-v0.26.0/community-cloud-linux-arm64.tar.gz"
+      sha256 "8ed079c3c452c5fa8b0beaf22c54984e9101add8fd59b263c06cecc89bb23924"
     end
     on_intel do
-      url "https://github.com/Mellow-Technology/community-cloud/releases/download/installer-v0.25.2/community-cloud-linux-x64.tar.gz"
-      sha256 "7b4ab3aeb29e564a22ad2bc783d220bbccd3eda72308c540193999846bfa0d1f"
+      url "https://github.com/Mellow-Technology/community-cloud/releases/download/installer-v0.26.0/community-cloud-linux-x64.tar.gz"
+      sha256 "53126ed33aa3893155d0fadf6f479c89a3350d19cbf58a6bf610a4b3ba6277f0"
     end
   end
 
